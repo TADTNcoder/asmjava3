@@ -1,0 +1,81 @@
+/* style.css - giao diện tùy chỉnh cho Lab6 */
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #f4f7fb;
+  color: #2b2b2b;
+  margin: 0;
+  padding: 0;
+}
+.container-app {
+  max-width: 1100px;
+  margin: 28px auto;
+  padding: 20px;
+}
+.app-header {
+  background: linear-gradient(90deg, #4f46e5, #06b6d4);
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(16,24,40,0.12);
+}
+.app-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+.card-custom {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+  margin-top: 18px;
+}
+.form-control {
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+textarea.form-control {
+  min-height: 100px;
+  padding-top: 10px;
+}
+.table-custom {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.table-custom thead {
+  background: linear-gradient(90deg,#0ea5a4,#06b6d4);
+  color: #fff;
+  font-weight: 600;
+}
+.table-custom th, .table-custom td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #f1f5f9;
+}
+.table-custom tbody tr:hover {
+  background: #fbfdff;
+}
+.btn {
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: 600;
+}
+.btn-primary {
+  background: #3740ff;
+  color: #fff;
+  border: none;
+}
+.btn-success { background: #10b981; color: #fff; border: none; }
+.btn-danger { background: #ef4444; color: #fff; border: none; }
+.status {
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+.status.success { background: #ecfdf5; color: #065f46; }
+.status.error { background: #fff1f2; color: #7f1d1d; }
